@@ -428,14 +428,32 @@ setprop service.adb.tcp.port 5555
 stop adbd
 start adbd
 
-# 自动启动 PhoneBox 副屏
+# 启动悬浮 PhoneBox 图标 & 自动启动 PhoneBox 副屏
+am start-foreground-service -n com.huaxinlab.lx04dock/.OverlayService >/dev/null 2>&1
 am start -n net.oxog.phonebox.deskpanel/.MainActivity >/dev/null 2>&1
 EOF
 chmod 0755 /data/adb/service.d/lx04-startup.sh
 chown 0:0 /data/adb/service.d/lx04-startup.sh'
 ```
 
-### 8.4 Mac 防火墙放行并改回原装电源
+### 8.4 （推荐）安装桌面悬浮快捷图标，划掉 PhoneBox 后一键重新打开
+
+因为小爱原生桌面没有第三方 App 列表，不小心划掉 PhoneBox 后无法直接点开。本仓库自带极简悬浮图标工具 [app/lx04-dock/](app/lx04-dock/)（仅 12 KB，原生无依赖）：打开 PhoneBox 时自动隐藏，退回小爱桌面/时钟时自动在角落显示可拖动的 PhoneBox 图标，点一下即可重新打开。
+
+```bash
+# 编译 APK（需要本机已安装 JDK 与 Android SDK）
+bash app/lx04-dock/build.sh
+
+# 安装并授予悬浮窗与前后台检测权限
+adb install -r work/lx04-dock.apk
+adb shell '
+  appops set com.huaxinlab.lx04dock SYSTEM_ALERT_WINDOW allow
+  appops set com.huaxinlab.lx04dock GET_USAGE_STATS allow
+  am start-foreground-service -n com.huaxinlab.lx04dock/.OverlayService
+'
+```
+
+### 8.5 Mac 防火墙放行并改回原装电源
 
 1. 打开 Mac **系统设置 → 网络 → 防火墙 → 选项**，将 `/Applications/PhoneBox.app` 设为 **「允许传入连接」**，然后重启一次 `PhoneBox.app`；
 2. 拔掉 USB 数据线，把音箱插回原来的电源适配器；
