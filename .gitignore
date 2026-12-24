@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# Large / device-specific backups & build artifacts (kept locally only)
+backups/
+work/
+tools/
+
+# Binary images & packages
+*.bin
+*.img
+*.apk
+*.dmg
+*.zip
