@@ -1,6 +1,6 @@
 # Xiaoai-Speaker-LX04
 
-小米小爱触屏音箱（LX04，固件 `2.42.118`，MT8167 / Android 8.1）在 macOS 上的改造记录、脚本与完整教程：保留原厂小爱功能，升级 WebView 138（Magisk 无系统挂载），接入 PhoneBox 无线桌面副屏，禁用 OTA 弹窗。
+小米小爱触屏音箱（LX04，固件 `2.42.118`，MT8167 / Android 8.1）开源改造记录、脚本与完整技术手册（Windows / Linux / macOS 均适用，实测环境为 macOS）：保留原厂小爱功能，升级 WebView 138（Magisk 无系统挂载），接入 PhoneBox 无线桌面副屏，禁用 OTA 弹窗。
 
 ## 目录说明
 
