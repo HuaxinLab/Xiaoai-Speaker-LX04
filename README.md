@@ -9,5 +9,3 @@
 - [scripts/build_patched_boot_b.py](scripts/build_patched_boot_b.py)：离线修补 `boot_b`（Magisk v30.7 + 密钥认证 ADB + 完整性自检）
 - [scripts/flash_unlock_and_boot_b.py](scripts/flash_unlock_and_boot_b.py)：单次 BROM 连接完成解锁 `seccfg`、刷写 `boot_b`、读回校验与 `--restore` 原厂回滚
 - [app/lx04-dock/](app/lx04-dock/)：极简原生悬浮快捷图标（仅 12 KB）：退回小爱桌面时在角落显示可拖动的 PhoneBox 图标，点一下即重新打开 PhoneBox，进入 PhoneBox 后自动隐藏
-
-> **说明**：`backups/`（约 3.6 GB 整机原厂分区备份）、`tools/`、`work/`、`.venv/` 已在 `.gitignore` 中排除，仅保留在本地，不上传至 Git 仓库。
