@@ -4,7 +4,7 @@
 
 ## 目录说明
 
-- [LX04_刷机与PhoneBox副屏完整教程.md](LX04_刷机与PhoneBox副屏完整教程.md)：完整可独立复现的刷机、升级 WebView 138、配置 PhoneBox 无线副屏与排障手册
+- [LX04_技术实现与完整命令手册.md](LX04_技术实现与完整命令手册.md)：面向有技术基础的开发者，完整列出所用开源工具、底层步骤、全部命令行细节与排障/救砖方法（也可直接喂给 AI Agent 辅助执行）
 - [lx04_research.md](lx04_research.md)：前期方案调研与同类项目对比
 - [scripts/build_patched_boot_b.py](scripts/build_patched_boot_b.py)：离线修补 `boot_b`（Magisk v30.7 + 密钥认证 ADB + 完整性自检）
 - [scripts/flash_unlock_and_boot_b.py](scripts/flash_unlock_and_boot_b.py)：单次 BROM 连接完成解锁 `seccfg`、刷写 `boot_b`、读回校验与 `--restore` 原厂回滚
